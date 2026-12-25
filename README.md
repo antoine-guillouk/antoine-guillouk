@@ -1,6 +1,6 @@
 # Hi, I'm Antoine 👋
 
-Applied AI Engineer at Artefact, in Paris. On my own time, I build small tools around personal data: running, health, spending. They run on my own machine, and secrets stay in the macOS Keychain.
+Applied AI Engineer at Artefact, in Paris. On my own time, I build small tools around personal data: running, health, spending. They run on my own machine.
 
 ## Projects
 
